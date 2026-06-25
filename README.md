@@ -6,7 +6,7 @@
 - 名前・好きな麺類・理由を入力して、CSVファイルに保存し、回答一覧として表示する。
 
 ## ③アプリのデプロイURL
-デプロイしていません。
+- https://haruwo-becoming.sakura.ne.jp/kadai06_php/form.php
 
 ## ④アプリのログイン用IDまたはPassword（ある場合）
 - ID: ー
